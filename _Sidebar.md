@@ -1,7 +1,7 @@
 ### Getting Started
 
 [Installation](Installation)  
-<sub>Set up the package in your Laravel app</sub>
+Set up the package in your Laravel app
 
 [Quick Start](Quick-Start)  
 <sub>Get running in 5 minutes</sub>
