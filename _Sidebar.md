@@ -4,50 +4,50 @@
 Set up the package in your Laravel app
 
 [Quick Start](Quick-Start)  
-<sub>Get running in 5 minutes</sub>
+Get running in 5 minutes
 
 [Basic Usage](Basic-Usage)  
-<sub>Common patterns and examples</sub>
+Common patterns and examples
 
 ---
 
 ### Core Concepts
 
 [How It Works](How-It-Works)  
-<sub>Understanding the evaluation engine</sub>
+Understanding the evaluation engine
 
 [Rule Types](Rule-Types)  
-<sub>Available rule types and configurations</sub>
+Available rule types and configurations
 
 [Priority System](Priority-System)  
-<sub>How rule priority affects evaluation</sub>
+How rule priority affects evaluation
 
 ---
 
 ### Advanced Topics
 
 [Inventory Gates](Inventory-Gates)  
-<sub>Dynamic availability based on stock</sub>
+Dynamic availability based on stock
 
 [Custom Evaluators](Custom-Evaluators)  
-<sub>Build your own rule types</sub>
+Build your own rule types
 
 [Complex Scenarios](Complex-Scenarios)  
-<sub>Real-world implementation patterns</sub>
+Real-world implementation patterns
 
 [Performance Tips](Performance-Tips)  
-<sub>Optimization strategies</sub>
+Optimization strategies
 
 ---
 
 ### API Reference
 
 [Configuration](Configuration)  
-<sub>Package configuration options</sub>
+Package configuration options
 
 [Models & Traits](Models-and-Traits)  
-<sub>Available models and traits</sub>
+Available models and traits
 
 [Testing](Testing)  
-<sub>Testing your availability rules</sub>
+Testing your availability rules
 
