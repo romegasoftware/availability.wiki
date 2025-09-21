@@ -65,6 +65,8 @@ If your project uses Laravel Boost for AI-assisted workflows, publish the packag
 php artisan vendor:publish --tag=availability-ai
 ```
 
+> **Note:** Run `php artisan boost:install` after publishing the AI helper.
+
 Re-run the command with the `--force` flag any time you want to refresh the helper files after updating the package.
 
 ## Verify Installation
