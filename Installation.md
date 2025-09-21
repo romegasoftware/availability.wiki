@@ -57,6 +57,16 @@ This allows you to:
 
 > **Note:** If you customize the table name, update the `table` value in your config file.
 
+## Optional: Publish Boost AI Helper
+
+If your project uses Laravel Boost for AI-assisted workflows, publish the packaged `.ai` helper files so Boost can load the availability guidelines:
+
+```bash
+php artisan vendor:publish --tag=availability-ai
+```
+
+Re-run the command with the `--force` flag any time you want to refresh the helper files after updating the package.
+
 ## Verify Installation
 
 Test that everything is working:

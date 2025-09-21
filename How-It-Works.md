@@ -14,7 +14,7 @@ Initial State (from default) → Rule 1 → Rule 2 → Rule 3 → Final State
 
 ### 1. Start with Default State
 
-Every resource has a default availability state:
+Every resource has a default availability state. You may define this per model by creating a `availability_default` field that casts to `Effect`, or if it's not set on the model, it'll default to the config file's value.
 
 ```php
 $resource->availability_default = Effect::Allow; // or Effect::Deny
@@ -51,7 +51,7 @@ The state after all rules have been evaluated is the final availability.
 Let's trace through an evaluation:
 
 ```php
-// Resource Configuration
+// Resource Configuration (or if not defined, inherit from config file)
 $room->availability_default = Effect::Deny;
 $room->availability_timezone = 'America/New_York';
 
